@@ -1,5 +1,5 @@
 // 파주 농사달력 — 오프라인 캐시
-const CACHE = 'farm-v2';
+const CACHE = 'farm-v3';
 const ASSETS = [
   './',
   './index.html',
